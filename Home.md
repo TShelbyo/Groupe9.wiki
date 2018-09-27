@@ -10,18 +10,18 @@ DEBUT
 
  j <- 0
 
- POUR i allant de 0 à N
+ POUR i allant de 0 à N-1
   SI t[i] != -1
    nTab[j] <- t[i]
    j++
   FIN SI
  FIN POUR
 
- POUR k allant de j+1 à N
+ POUR k allant de j+1 à N-1
   nTab[k] == -1
  FIN POUR
 
- POUR k allant de 0 à N
+ POUR k allant de 0 à N-1
   AFFICHE nTab[k]
  FIN POUR
 
