@@ -1,0 +1,4 @@
+Pour cet exercice, nous nous sommes réunis tous les six le lundi 1er octobre.
+Pour ce TD, Marc est le coordinateur, Ambre la modératrice, Paul le secrétaire et Sofiane le rédacteur.
+Les trois premières questions et la partie 1 de la quatrième n'ont pas vraiment posé de problème, tout le monde dans le groupe semble maîtriser les relations d'ordre ainsi que les notions de max, majorants et bornes sup. Pareil pour l'élément minimal dont la définition était plutôt claire. 
+A partir de la partie 2 de la question 4, la notion de relation bien fondée est apparue et c'est cette notion (et surtout sa définition à base de suite décroissante infinie) qui nous a paru franchement peu intuitive. Nous avons tout de même réussi à répondre aux dernières questions principalement grâce à la méthodologie du raisonnement et au raisonnement par l'absurde. Nous avons en quelque sorte mieux compris la notion de relation bien fondée en travaillant avec l'élément minimal.
