@@ -1,0 +1,2 @@
+Pour cet exercice nous nous sommes réunis le jeudi 18 octobre, tous les membres du groupe étaient présents.
+La compréhension du problème n'a pas posé un grand problème, et nous avons vite mis d’accord sur un pseudo-code. Quant à l’implémentation, nous avons commencé par implémenter le type pile en C et les différentes opérations sur ce type à savoir : l’addition, la soustraction, la multiplication et la division, et puis à écrire le programme principal, et à le tester.
